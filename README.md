@@ -2,8 +2,8 @@
 
 A rocket game: build a staged rocket, reach orbit, fly to the Moon and back. Prototype.
 
-**[Download for Windows](https://github.com/BlueGrot/MannedSpaceflight/releases/latest/download/MannedSpaceflight-Windows.zip)** (930 MB)  
-**[Download for Mac](https://github.com/BlueGrot/MannedSpaceflight/releases/latest/download/MannedSpaceflight-Mac.zip)** (951 MB)
+**[Download for Windows](https://github.com/BlueGrot/MannedSpaceflight/releases/latest/download/MannedSpaceflight-Windows.zip)** (955 MB)  
+**[Download for Mac](https://github.com/BlueGrot/MannedSpaceflight/releases/latest/download/MannedSpaceflight-Mac.zip)** (976 MB)
 
 Uses about 2 GB of graphics memory, and 1.6 GB of disk on Windows, 1.7 GB on a Mac. The controls are under the KEYS tab on the drawing board.
 
