@@ -7,14 +7,26 @@ A rocket game: build a staged rocket, reach orbit, fly to the Moon and back. Pro
 
 Uses about 2 GB of graphics memory, and 2.0 GB of disk on Windows, 2.1 GB on a Mac. The controls are under the KEYS tab on the drawing board.
 
-## First start on Windows
-64-bit Windows. Unzip the whole folder and start `MannedSpaceflight.exe`. The `.pck` file has to stay beside it.
-The program is not signed, so Windows may warn about an unknown publisher: More info, then Run anyway.
+## The first start
 
-## First start on a Mac
-macOS 11 or later, Apple silicon or Intel (not tried on Intel). The app is not registered with Apple, so macOS blocks it the first time:
-1. Open `MannedSpaceflight.app` once and close the warning.
-2. Go to System Settings, Privacy & Security, and scroll down.
-3. Click Open Anyway beside the app's name.
+Your computer will warn you the first time, because the game is not signed: a signature has to be bought from Apple and from Microsoft. The warning means that they do not know who made the program. It does not mean that anything harmful was found.
 
-Credits and licences are in the zip and at the bottom of the KEYS tab.
+Download the game only from this page.
+
+### Windows
+For 64-bit Windows.
+
+1. Unzip the whole folder. The game does not start from inside the zip.
+2. Start `MannedSpaceflight.exe`. The `.pck` file has to stay beside it.
+3. If a blue window says that Windows protected your PC, click **More info**, then **Run anyway**.
+
+### Mac
+For macOS 11 or later, Apple silicon or Intel (not tried on Intel).
+
+1. Unzip the file and open `MannedSpaceflight.app`. The Mac blocks it. Click **Done**, not Move to Trash.
+2. Open **System Settings**, then **Privacy & Security**, and scroll down to Security.
+3. Click **Open Anyway** and enter the password you log in with. The button is there for about an hour after step 1. If it is gone, open the game again.
+
+After this the game starts normally. A new version has to be allowed again.
+
+Credits and licences are in the zip, and in the game under Settings.
